@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Silsilah Keluarga Besar - Family Tree Website
 
 Website modern untuk menampilkan silsilah keluarga besar Kasid bin Talam & Sugri binti Surya dengan Material Design.
@@ -165,3 +166,7 @@ Untuk pertanyaan dan bantuan, silakan buat issue di repository ini.
 ---
 
 Dibuat dengan ❤️ untuk Keluarga Besar Kasid bin Talam & Sugri binti Surya
+=======
+# family-tree
+>>>>>>> 4121dbb4e1c2d2c9bc27511bb457fdc7e6ec3605
+# family-tree
